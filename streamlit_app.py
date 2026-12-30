@@ -7,7 +7,7 @@ import pandas as pd
 import streamlit as st
 import sympy as sp
 
-from cosmos_law_predictor import (
+from discovery import (
     discover_algebraic_law,
     discover_ode_system,
     generate_sample_dataset,
